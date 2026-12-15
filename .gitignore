@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+*.egg
+
+# Environments
+.venv/
+venv/
+env/
+.Python
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data: never commit patient data
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+!tests/data/**
+
+# Editors
+.vscode/
+.idea/
+*.swp

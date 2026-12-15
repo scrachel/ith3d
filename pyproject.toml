@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ith3d"
+version = "0.1.0"
+description = "3D voxel-wise intra-tumor heterogeneity quantification for CT volumes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Chengyu Ding" }]
+keywords = ["radiomics", "medical-imaging", "intra-tumor-heterogeneity", "3d", "ct"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "scikit-learn>=1.0",
+    "SimpleITK>=2.1",
+    "pyradiomics>=3.0",
+]
+
+[project.optional-dependencies]
+dicom = ["pydicom>=2.2"]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+ith3d = "ith3d.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ith3d*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
