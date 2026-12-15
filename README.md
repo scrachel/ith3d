@@ -11,6 +11,15 @@ Python 包。
 > 2D 方法只在肿瘤最大层面上计算，丢失了沿 z 轴的空间结构。本项目对瘤内**每个体素**建立
 > 邻域窗口、提取影像组学特征、聚类成亚区（habitat），再由三维连通域统计得到 ITH 评分。
 
+**已用于已发表研究**：该方法被用于构建基于 3D ITH 生境成像的 MRI 模型，预测肝细胞癌（HCC）
+的不同血管模式，成果发表于 *Academic Radiology*（2025）。
+
+> Xie Y, ..., Ding C, Zhang X. *MRI-Based Models Using Habitat Imaging for Predicting
+> Distinct Vascular Patterns in Hepatocellular Carcinoma.*
+> Acad Radiol. 2025;32(11):6491-6502.
+> [doi:10.1016/j.acra.2025.07.010](https://doi.org/10.1016/j.acra.2025.07.010) ·
+> [PubMed 40713321](https://pubmed.ncbi.nlm.nih.gov/40713321/)
+
 ## 为什么值得看这个仓库
 
 如果你关心的是**如何把一个 O(N_volume) 的逐体素算法变成能跑完的工具**，这里有完整的三个环节：
@@ -182,7 +191,19 @@ phantom。`.gitignore` 已排除 `*.nii*`、`*.dcm` 等影像格式以防误提�
 
 ## 引用
 
-若使用本项目，请同时引用原始 2D 方法：
+### 本项目方法的实际应用
+
+本 3D ITH 方法已被用于以下研究，可作为方法有效性的参考：
+
+> Xie Y, Zhang T, Liu Z, Yan Z, Yu Y, Qu Q, Gu C, **Ding C**, Zhang X.
+> MRI-Based Models Using Habitat Imaging for Predicting Distinct Vascular Patterns in
+> Hepatocellular Carcinoma. *Academic Radiology*. 2025 Nov;32(11):6491-6502.
+> doi:[10.1016/j.acra.2025.07.010](https://doi.org/10.1016/j.acra.2025.07.010)
+> · PMID: [40713321](https://pubmed.ncbi.nlm.nih.gov/40713321/)
+
+### 上游 2D 方法（须同时引用）
+
+若使用本项目，请同时引用原始 ITHscore 方法：
 
 > Li et al., ITHscore: comprehensive quantification of intra-tumor heterogeneity in NSCLC
 > by multi-scale radiomic features, *European Radiology*, 2022.
