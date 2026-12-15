@@ -189,4 +189,4 @@ phantom。`.gitignore` 已排除 `*.nii*`、`*.dcm` 等影像格式以防误提�
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)（含上游 ITHscore 的版权声明）。
+MIT，见 [LICENSE](LICENSE)。本项目的上游来源与第三方版权声明见 [NOTICE](NOTICE)。

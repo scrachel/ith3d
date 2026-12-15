@@ -1,0 +1,33 @@
+# 上游项目许可与署名
+
+本项目 **ith3d** 是 [ITHscore](https://github.com/LiJiaqi96/ITHscore) 的衍生作品。
+`ith3d/roi.py`、`ith3d/features.py`、`ith3d/clustering.py`、`ith3d/scoring.py`
+中的 2D 原始算法逻辑来自该项目，本项目将其推广到三维并重构为可复用包。
+
+依据 MIT 许可，下方保留上游项目的完整版权声明。
+
+---
+
+## ITHscore
+
+MIT License
+
+Copyright (c) [2021] [Jackie]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
